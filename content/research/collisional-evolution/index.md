@@ -5,7 +5,7 @@ summary: How did asteroids evolve due to collisions from cratering to catastroph
 tags: ["Asteroids"]
 ---
 
-<span style="font-size:0.85em;">
+<span style="font-size:0.85em; text-align: justify;">
   
 This work investigates how collisions reshape asteroids and what their craters and present-day shapes reveal about their interiors and origins. We used simulations of giant crater formation on 253 Mathilde to constrain its cohesive, porous interior and explore the collisional origins of small carbonaceous asteroids. We also combined SPH–DEM simulations with an artificial neural network to infer plausible impact conditions from basaltic asteroid shapes, identifying a possible sub-catastrophic pathway to Eros-like bilobed remnants. Together, these studies connect material properties, impact physics, and observable morphology to understand asteroid evolution from cratering to catastrophic disruption.
 
